@@ -251,13 +251,12 @@ Cite the article (all six authors); [CITATION.cff](CITATION.cff) also lists this
 }
 ```
 
-**Licences.** No licence file is included yet: a licence for the new code will
-be added after the maintainer confirms rights. Until then, all rights are
-reserved by default. The article is CC BY-NC-ND 4.0; no figure from it is
-reproduced here, and every figure in this repository is generated from code.
-The article's licence does not cover the original images, which are not
-distributed. ImageNet weights are downloaded from torchvision under their own
-terms.
+**Licences.** The code, configuration files and generated figures in this
+repository are released under the [MIT License](LICENSE). That licence does not
+extend to the article, which is CC BY-NC-ND 4.0; no figure from it is reproduced
+here, and every figure in this repository is generated from code. Neither licence
+covers the original images, which are not distributed. ImageNet weights are
+downloaded from torchvision under their own terms.
 
 **Acknowledgments.** The authors of the original study; the PyTorch,
 torchvision, scikit-learn and OpenCV projects.

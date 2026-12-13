@@ -5,6 +5,7 @@ message: >-
 title: "TumorSageNet: Mango Leaf Disease Classification (reproduction repository)"
 type: software
 version: 0.1.0
+license: MIT
 date-released: "2026-12-13"
 repository-code: "https://github.com/MdZakirHossain01/TumorSageNet-Mango-Leaf-Disease-Classification"
 authors:

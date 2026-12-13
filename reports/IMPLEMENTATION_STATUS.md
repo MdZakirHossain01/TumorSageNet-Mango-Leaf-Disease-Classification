@@ -38,8 +38,8 @@ the timings below are long. Timings are not a property of this code.
 | External-dataset runs | `NOT_RUN` | no external dataset was configured; none is substituted by default |
 | Ablation grid | `NOT_RUN` on data; plan verified | `python scripts/run_ablations.py --dry-run` lists all entries |
 | CI workflow | written, `NOT_RUN` | `.github/workflows/ci.yml`; it runs only after the repository is pushed |
-| GitHub publication | `BLOCKED` | see below |
-| Licence | none added | pending a rights decision by the maintainer and coauthors |
+| GitHub publication | from the maintainer's account | see below |
+| Licence | MIT for code, configs and generated figures | `LICENSE`; the article (CC BY-NC-ND 4.0) and the dataset are excluded from its scope |
 
 ## Tests and coverage
 
@@ -129,26 +129,16 @@ them against each other.
 
 ## GitHub publication
 
-`BLOCKED`. The authenticated `gh` account on the build machine is not
-`MdZakirHossain01`, and the target repository
-`MdZakirHossain01/TumorSageNet-Mango-Leaf-Disease-Classification` does not exist
-(HTTP 404). A repository cannot be created under another user's account, so none was
-created and nothing was pushed. The code is committed to a local Git repository only.
-
-To publish, the maintainer authenticates on his own machine and creates the repository
-private by default:
-
-```
-gh auth login
-gh auth status
-gh repo create MdZakirHossain01/TumorSageNet-Mango-Leaf-Disease-Classification --private --source . --push
-```
+The repository is published from the maintainer's own account, MdZakirHossain01, as a
+public repository. No credential is stored in the repository, its configuration or its
+history. Test results on GitHub runners are those reported by the Actions workflow for
+each commit; the local results above were measured before publication.
 
 ## Remaining actions
 
 1. Request the original images from the corresponding author, place them as described
    in `data/README.md`, then run `python scripts/run_all.py` and
    `python scripts/run_ablations.py`.
-2. Decide the licence with the coauthors before making the repository public.
+2. Confirm with the coauthors that the MIT licence for the new code is acceptable.
 3. Install a TeX distribution and compile `reports/latex/report.tex`.
 4. After the first push, confirm that the CI workflow passes on GitHub runners.
