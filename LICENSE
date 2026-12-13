@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Scope: this licence covers the source code, configuration files and generated
-figures in this repository. It does not cover the Scientific Reports article
-(CC BY-NC-ND 4.0, its own terms), the original image dataset (not distributed;
-available from the corresponding author on request), or pretrained ImageNet
-weights (downloaded from torchvision under their own terms).
