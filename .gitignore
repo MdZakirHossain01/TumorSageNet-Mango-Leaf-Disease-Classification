@@ -1,0 +1,37 @@
+# environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# data: never committed (on request from the corresponding author)
+/data/*
+!/data/README.md
+!/data/manifest.example.csv
+
+# heavy or machine-specific run outputs
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+/reports/runs/
+/reports/smoke/
+/reports/smoke_ablation/
+/reports/comparisons/
+/reports/latex/*.aux
+/reports/latex/*.log
+/reports/latex/*.fls
+/reports/latex/*.fdb_latexmk
+/reports/latex/*.out
+
+# secrets
+.env
+*.pem
+*.key

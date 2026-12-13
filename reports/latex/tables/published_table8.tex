@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Published table8 (reference, verbatim)}
+\label{tab:pub-table8}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+provenance & configuration & augmentation & color\_space & attention & lstm & accuracy\_pct \\
+\midrule
+PUBLISHED\_REFERENCE & Baseline CNN & $\times$ & $\times$ & $\times$ & $\times$ & 93.10 \\
+PUBLISHED\_REFERENCE & +Augmentation & \checkmark{} & $\times$ & $\times$ & $\times$ & 95.60 \\
+PUBLISHED\_REFERENCE & +Color Space & \checkmark{} & \checkmark{} & $\times$ & $\times$ & 97.20 \\
+PUBLISHED\_REFERENCE & +Attention & \checkmark{} & \checkmark{} & \checkmark{} & $\times$ & 98.60 \\
+PUBLISHED\_REFERENCE & +LSTM (Full Model) & \checkmark{} & \checkmark{} & \checkmark{} & \checkmark{} & 99.80 \\
+\bottomrule
+\end{tabular}
+\end{table}

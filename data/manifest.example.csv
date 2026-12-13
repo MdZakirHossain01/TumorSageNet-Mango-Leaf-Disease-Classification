@@ -1,0 +1,4 @@
+sample_id,relative_path,label,class_id,sha256,width,height,source,orchard_id,tree_id,leaf_id,session_id,duplicate_group,split,is_augmented,parent_id
+anthracnose-3f2a9c1d0b4e,Anthracnose/IMG_0001.jpg,Anthracnose,0,3f2a9c1d0b4e0000000000000000000000000000000000000000000000000000,6000,4000,authorized_original,orchard-A,tree-07,leaf-0001,2024-05-10,dup-0001,train,False,
+anthracnose-3f2a9c1d0b4e-aug1,Anthracnose/aug/IMG_0001_r15.jpg,Anthracnose,0,9b1e00000000000000000000000000000000000000000000000000000000aa01,6000,4000,authorized_original,orchard-A,tree-07,leaf-0001,2024-05-10,dup-0001,train,True,anthracnose-3f2a9c1d0b4e
+healthy-a81c22e90f11,Healthy/IMG_0412.jpg,Healthy,5,a81c22e90f110000000000000000000000000000000000000000000000000000,6000,4000,authorized_original,orchard-B,tree-02,leaf-0412,2024-05-11,dup-0412,test,False,

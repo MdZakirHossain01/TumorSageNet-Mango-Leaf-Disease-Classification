@@ -1,0 +1,6 @@
+base: ../base.yaml
+data:
+  image_size: 128
+model:
+  name: knn10
+  pretrained: false

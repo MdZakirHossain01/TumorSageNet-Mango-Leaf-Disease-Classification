@@ -1,0 +1,6 @@
+base: ../base.yaml
+data:
+  image_size: 224
+model:
+  name: custom_cnn
+  pretrained: false

@@ -1,0 +1,8 @@
+base: ../base.yaml
+data:
+  image_size: 528              # [paper] Table 10
+train:
+  batch_size: 32               # [paper]; use grad_accum on small GPUs (effective size is logged)
+model:
+  name: efficientnet_b7
+  pretrained: true

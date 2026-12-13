@@ -1,0 +1,182 @@
+{
+  "_provenance": "Transcribed from Ghosh et al., Sci Rep 16, 11033 (2026), doi:10.1038/s41598-026-40944-2. REFERENCE VALUES ONLY: never copied into measured outputs. Table values are verbatim. Figure values were read from the published figures; 'confidence' records how legible they were. Re-check any 'medium' value against the authors' original figure files before citing it.",
+  "class_order": ["Anthracnose", "Bacterial Canker", "Cutting Weevil", "Die Back", "Gall Midge", "Healthy", "Powdery Mildew", "Sooty Mould"],
+  "table3_knn_k3": {
+    "source": "Table 3, p16",
+    "rows": {
+      "Anthracnose": [0.92, 0.33, 0.48, 101],
+      "Bacterial Canker": [0.88, 0.96, 0.91, 90],
+      "Cutting Weevil": [1.00, 1.00, 1.00, 93],
+      "Die Back": [0.77, 1.00, 0.87, 123],
+      "Gall Midge": [0.86, 0.77, 0.81, 91],
+      "Healthy": [0.75, 0.98, 0.85, 104],
+      "Powdery Mildew": [0.90, 0.93, 0.91, 86],
+      "Sooty Mould": [1.00, 0.58, 0.73, 112]
+    },
+    "averages": {
+      "Micro Avg": [0.86, 0.81, 0.84, 800],
+      "Macro Avg": [0.88, 0.82, 0.82, 800],
+      "Weighted Avg": [0.88, 0.81, 0.82, 800],
+      "Samples Avg": [0.81, 0.81, 0.81, 800]
+    },
+    "columns": ["precision", "recall", "f1", "support"]
+  },
+  "table4_knn_k10": {
+    "source": "Table 4, p16",
+    "rows": {
+      "Anthracnose": [1.00, 0.18, 0.30, 101],
+      "Bacterial Canker": [0.89, 0.96, 0.92, 90],
+      "Cutting Weevil": [1.00, 1.00, 1.00, 93],
+      "Die Back": [0.81, 1.00, 0.89, 123],
+      "Gall Midge": [0.91, 0.56, 0.69, 91],
+      "Healthy": [0.73, 0.94, 0.82, 104],
+      "Powdery Mildew": [0.88, 0.91, 0.89, 86],
+      "Sooty Mould": [1.00, 0.33, 0.50, 112]
+    },
+    "averages": {
+      "Micro Avg": [0.86, 0.73, 0.79, 800],
+      "Macro Avg": [0.90, 0.73, 0.75, 800],
+      "Weighted Avg": [0.90, 0.73, 0.75, 800],
+      "Samples Avg": [0.73, 0.73, 0.73, 800]
+    },
+    "columns": ["precision", "recall", "f1", "support"]
+  },
+  "table5_summary": {
+    "source": "Table 5, p17 (fractions as printed)",
+    "columns": ["train_loss", "train_acc", "val_loss", "val_acc", "test_loss", "test_acc"],
+    "rows": {
+      "alexnet": [1.30, 1.0, 1.30, 0.99, 1.31, 0.99],
+      "hybrid": [0.24, 1.0, 0.24, 1.0, 0.24, 1.0],
+      "efficientnet_b7": [1.29, 0.98, 1.30, 0.98, 1.29, 0.98],
+      "vgg19": [0.89, 0.84, 0.76, 0.85, 0.83, 0.82],
+      "vgg16": [0.84, 0.75, 0.81, 0.84, 0.83, 0.83],
+      "custom_cnn": [0.39, 0.98, 0.37, 1.0, 0.38, 0.99]
+    }
+  },
+  "table6_hybrid": {
+    "source": "Table 6, p17",
+    "supports": {"Anthracnose": 43, "Bacterial Canker": 37, "Cutting Weevil": 42, "Die Back": 46, "Gall Midge": 36, "Healthy": 43, "Powdery Mildew": 30, "Sooty Mould": 43},
+    "all_per_class_precision_recall_f1": 1.00,
+    "total_support": 320
+  },
+  "table8_ablation": {
+    "source": "Table 8, p23",
+    "rows": [
+      {"configuration": "Baseline CNN", "augmentation": false, "color_space": false, "attention": false, "lstm": false, "accuracy_pct": 93.1},
+      {"configuration": "+Augmentation", "augmentation": true, "color_space": false, "attention": false, "lstm": false, "accuracy_pct": 95.6},
+      {"configuration": "+Color Space", "augmentation": true, "color_space": true, "attention": false, "lstm": false, "accuracy_pct": 97.2},
+      {"configuration": "+Attention", "augmentation": true, "color_space": true, "attention": true, "lstm": false, "accuracy_pct": 98.6},
+      {"configuration": "+LSTM (Full Model)", "augmentation": true, "color_space": true, "attention": true, "lstm": true, "accuracy_pct": 99.8}
+    ]
+  },
+  "table9_hybrid_ablation": {
+    "source": "Table 9, p24 (verbatim strings; the article prints placeholders)",
+    "rows": [
+      {"configuration": "EfficientNet-B7", "attention": "×", "lstm": "×", "accuracy": "97.x"},
+      {"configuration": "EficientNet-B7+Attention", "attention": "✓", "lstm": "×", "accuracy": "98.x"},
+      {"configuration": "+Color Space", "attention": "✓", "lstm": "✓", "accuracy": "×"},
+      {"configuration": "Full Hybrid Model", "attention": "✓", "lstm": "✓", "accuracy": "99.x"}
+    ]
+  },
+  "table10_training": {
+    "source": "Table 10, p24",
+    "rows": {
+      "alexnet": {"pretrained": "ImageNet", "input": 224, "optimizer": "Adam", "lr": 0.001, "batch": 32, "epochs": 50, "loss": "Categorical CE"},
+      "vgg16": {"pretrained": "ImageNet", "input": 224, "optimizer": "Adam", "lr": 0.001, "batch": 32, "epochs": 50, "loss": "Categorical CE"},
+      "vgg19": {"pretrained": "ImageNet", "input": 224, "optimizer": "Adam", "lr": 0.001, "batch": 32, "epochs": 50, "loss": "Categorical CE"},
+      "efficientnet_b7": {"pretrained": "ImageNet", "input": 528, "optimizer": "Adam", "lr": 0.001, "batch": 32, "epochs": 50, "loss": "Categorical CE"}
+    }
+  },
+  "fig11_binary_confusion": {
+    "source": "Fig. 11 (a)-(h) k=3 and (j)-(q) k=10, p19-20. Format per class: [[TN, FP], [FN, TP]]. Panel (I) is an accuracy-vs-k plot. The caption labels all panels 'K=3'; panels (j)-(q) reproduce Table 4 (k=10) exactly.",
+    "confidence": "high",
+    "k3": {
+      "Sooty Mould": [[688, 0], [47, 65]],
+      "Powdery Mildew": [[705, 9], [6, 80]],
+      "Healthy": [[662, 34], [2, 102]],
+      "Gall Midge": [[698, 11], [21, 70]],
+      "Die Back": [[640, 37], [0, 123]],
+      "Cutting Weevil": [[707, 0], [0, 93]],
+      "Bacterial Canker": [[698, 12], [4, 86]],
+      "Anthracnose": [[696, 3], [68, 33]]
+    },
+    "k10": {
+      "Sooty Mould": [[688, 0], [75, 37]],
+      "Powdery Mildew": [[703, 11], [8, 78]],
+      "Healthy": [[660, 36], [6, 98]],
+      "Gall Midge": [[704, 5], [40, 51]],
+      "Die Back": [[648, 29], [0, 123]],
+      "Cutting Weevil": [[707, 0], [0, 93]],
+      "Bacterial Canker": [[699, 11], [4, 86]],
+      "Anthracnose": [[699, 0], [83, 18]]
+    }
+  },
+  "fig12_multiclass_confusion": {
+    "source": "Fig. 12, p21. Rows = true, columns = predicted, class_order above.",
+    "custom_cnn_w": {
+      "confidence": "medium",
+      "note": "Two off-diagonal 1s are legible: one in the Anthracnose row and one in the Healthy row (Gall Midge column). The column of the Anthracnose error is read as Gall Midge but is not certain; it does not affect accuracy. Row sums equal Table 6 supports exactly.",
+      "matrix": [
+        [42, 0, 0, 0, 1, 0, 0, 0],
+        [0, 37, 0, 0, 0, 0, 0, 0],
+        [0, 0, 42, 0, 0, 0, 0, 0],
+        [0, 0, 0, 46, 0, 0, 0, 0],
+        [0, 0, 0, 0, 36, 0, 0, 0],
+        [0, 0, 0, 0, 1, 42, 0, 0],
+        [0, 0, 0, 0, 0, 0, 30, 0],
+        [0, 0, 0, 0, 0, 0, 0, 43]
+      ]
+    },
+    "vgg19_u": {
+      "confidence": "medium",
+      "note": "Anthracnose diagonal read as 31 (row then sums to Table 6 support 43).",
+      "matrix": [
+        [31, 0, 0, 1, 2, 7, 2, 0],
+        [1, 34, 0, 0, 0, 2, 0, 0],
+        [0, 0, 42, 0, 0, 0, 0, 0],
+        [0, 0, 0, 45, 0, 1, 0, 0],
+        [4, 1, 0, 1, 21, 8, 0, 1],
+        [2, 0, 0, 1, 0, 38, 0, 2],
+        [1, 0, 0, 2, 1, 0, 25, 1],
+        [1, 1, 0, 0, 1, 6, 5, 29]
+      ]
+    },
+    "vgg16_v": {
+      "confidence": "medium",
+      "matrix": [
+        [31, 0, 0, 2, 1, 8, 1, 0],
+        [1, 34, 0, 0, 0, 2, 0, 0],
+        [0, 0, 42, 0, 0, 0, 0, 0],
+        [0, 0, 0, 45, 0, 1, 0, 0],
+        [4, 1, 0, 1, 22, 8, 0, 0],
+        [2, 0, 0, 1, 0, 38, 0, 2],
+        [1, 0, 0, 2, 1, 0, 25, 1],
+        [2, 2, 0, 0, 1, 6, 3, 29]
+      ]
+    },
+    "hybrid_r": {"confidence": "low", "note": "Cell values not legible at published resolution; colour-bar maximum ~40 matches a 320-image cohort."},
+    "alexnet_s": {"confidence": "low", "note": "Cell values not legible; colour-bar maximum ~80, about twice that of panels (r), (u), (v), (w)."},
+    "efficientnet_b7_t": {"confidence": "low", "note": "Cell values not legible; colour-bar maximum ~80, about twice that of panels (r), (u), (v), (w)."}
+  },
+  "fig13_curves": {
+    "source": "Fig. 13, p22 (captions inside panels)",
+    "confidence": "medium",
+    "panels": {
+      "hybrid_a": {"epochs_plotted": 10, "best_loss_epoch": 10, "best_acc_epoch": 2},
+      "alexnet_b": {"epochs_plotted": 12, "best_loss_epoch": 12, "best_acc_epoch": 9},
+      "efficientnet_b7_c": {"epochs_plotted": 12, "best_loss_epoch": 12, "best_acc_epoch": 11},
+      "vgg19_d": {"epochs_plotted": 10, "best_loss_epoch": 10, "best_acc_epoch": 7},
+      "vgg16_e": {"epochs_plotted": 10, "best_loss_epoch": 10, "best_acc_epoch": 8},
+      "custom_cnn_f": {"epochs_plotted": 10, "best_loss_epoch": 10, "best_acc_epoch": 9}
+    },
+    "note": "In every panel the lowest validation loss is at the last plotted epoch, i.e. validation loss was still falling when training ended."
+  },
+  "fig6_image_axes": {
+    "source": "Fig. 6, p10",
+    "confidence": "medium",
+    "x_axis_max_tick": 300,
+    "approx_width_px": 320,
+    "approx_height_px": 240,
+    "note": "Axis extents of the plotted images are about 320 x 240 px, neither the stated 6000 x 4000 capture size nor the 224 x 224 model input."
+  }
+}

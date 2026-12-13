@@ -1,0 +1,1101 @@
+{
+  "knn_k3": {
+    "cells_compared": 48,
+    "cells_matching": 48,
+    "sum_tp": 652,
+    "sum_predicted_positive": 758,
+    "n_images": 800,
+    "comparison": [
+      {
+        "row": "Anthracnose",
+        "metric": "precision",
+        "printed": 0.92,
+        "recomputed": 0.9167,
+        "match": true
+      },
+      {
+        "row": "Anthracnose",
+        "metric": "recall",
+        "printed": 0.33,
+        "recomputed": 0.3267,
+        "match": true
+      },
+      {
+        "row": "Anthracnose",
+        "metric": "f1",
+        "printed": 0.48,
+        "recomputed": 0.4818,
+        "match": true
+      },
+      {
+        "row": "Anthracnose",
+        "metric": "support",
+        "printed": 101.0,
+        "recomputed": 101.0,
+        "match": true
+      },
+      {
+        "row": "Bacterial Canker",
+        "metric": "precision",
+        "printed": 0.88,
+        "recomputed": 0.8776,
+        "match": true
+      },
+      {
+        "row": "Bacterial Canker",
+        "metric": "recall",
+        "printed": 0.96,
+        "recomputed": 0.9556,
+        "match": true
+      },
+      {
+        "row": "Bacterial Canker",
+        "metric": "f1",
+        "printed": 0.91,
+        "recomputed": 0.9149,
+        "match": true
+      },
+      {
+        "row": "Bacterial Canker",
+        "metric": "support",
+        "printed": 90.0,
+        "recomputed": 90.0,
+        "match": true
+      },
+      {
+        "row": "Cutting Weevil",
+        "metric": "precision",
+        "printed": 1.0,
+        "recomputed": 1.0,
+        "match": true
+      },
+      {
+        "row": "Cutting Weevil",
+        "metric": "recall",
+        "printed": 1.0,
+        "recomputed": 1.0,
+        "match": true
+      },
+      {
+        "row": "Cutting Weevil",
+        "metric": "f1",
+        "printed": 1.0,
+        "recomputed": 1.0,
+        "match": true
+      },
+      {
+        "row": "Cutting Weevil",
+        "metric": "support",
+        "printed": 93.0,
+        "recomputed": 93.0,
+        "match": true
+      },
+      {
+        "row": "Die Back",
+        "metric": "precision",
+        "printed": 0.77,
+        "recomputed": 0.7688,
+        "match": true
+      },
+      {
+        "row": "Die Back",
+        "metric": "recall",
+        "printed": 1.0,
+        "recomputed": 1.0,
+        "match": true
+      },
+      {
+        "row": "Die Back",
+        "metric": "f1",
+        "printed": 0.87,
+        "recomputed": 0.8693,
+        "match": true
+      },
+      {
+        "row": "Die Back",
+        "metric": "support",
+        "printed": 123.0,
+        "recomputed": 123.0,
+        "match": true
+      },
+      {
+        "row": "Gall Midge",
+        "metric": "precision",
+        "printed": 0.86,
+        "recomputed": 0.8642,
+        "match": true
+      },
+      {
+        "row": "Gall Midge",
+        "metric": "recall",
+        "printed": 0.77,
+        "recomputed": 0.7692,
+        "match": true
+      },
+      {
+        "row": "Gall Midge",
+        "metric": "f1",
+        "printed": 0.81,
+        "recomputed": 0.814,
+        "match": true
+      },
+      {
+        "row": "Gall Midge",
+        "metric": "support",
+        "printed": 91.0,
+        "recomputed": 91.0,
+        "match": true
+      },
+      {
+        "row": "Healthy",
+        "metric": "precision",
+        "printed": 0.75,
+        "recomputed": 0.75,
+        "match": true
+      },
+      {
+        "row": "Healthy",
+        "metric": "recall",
+        "printed": 0.98,
+        "recomputed": 0.9808,
+        "match": true
+      },
+      {
+        "row": "Healthy",
+        "metric": "f1",
+        "printed": 0.85,
+        "recomputed": 0.85,
+        "match": true
+      },
+      {
+        "row": "Healthy",
+        "metric": "support",
+        "printed": 104.0,
+        "recomputed": 104.0,
+        "match": true
+      },
+      {
+        "row": "Powdery Mildew",
+        "metric": "precision",
+        "printed": 0.9,
+        "recomputed": 0.8989,
+        "match": true
+      },
+      {
+        "row": "Powdery Mildew",
+        "metric": "recall",
+        "printed": 0.93,
+        "recomputed": 0.9302,
+        "match": true
+      },
+      {
+        "row": "Powdery Mildew",
+        "metric": "f1",
+        "printed": 0.91,
+        "recomputed": 0.9143,
+        "match": true
+      },
+      {
+        "row": "Powdery Mildew",
+        "metric": "support",
+        "printed": 86.0,
+        "recomputed": 86.0,
+        "match": true
+      },
+      {
+        "row": "Sooty Mould",
+        "metric": "precision",
+        "printed": 1.0,
+        "recomputed": 1.0,
+        "match": true
+      },
+      {
+        "row": "Sooty Mould",
+        "metric": "recall",
+        "printed": 0.58,
+        "recomputed": 0.5804,
+        "match": true
+      },
+      {
+        "row": "Sooty Mould",
+        "metric": "f1",
+        "printed": 0.73,
+        "recomputed": 0.7345,
+        "match": true
+      },
+      {
+        "row": "Sooty Mould",
+        "metric": "support",
+        "printed": 112.0,
+        "recomputed": 112.0,
+        "match": true
+      },
+      {
+        "row": "Micro Avg",
+        "metric": "precision",
+        "printed": 0.86,
+        "recomputed": 0.8602,
+        "match": true
+      },
+      {
+        "row": "Micro Avg",
+        "metric": "recall",
+        "printed": 0.81,
+        "recomputed": 0.815,
+        "match": true
+      },
+      {
+        "row": "Micro Avg",
+        "metric": "f1",
+        "printed": 0.84,
+        "recomputed": 0.837,
+        "match": true
+      },
+      {
+        "row": "Micro Avg",
+        "metric": "support",
+        "printed": 800.0,
+        "recomputed": 800.0,
+        "match": true
+      },
+      {
+        "row": "Macro Avg",
+        "metric": "precision",
+        "printed": 0.88,
+        "recomputed": 0.8845,
+        "match": true
+      },
+      {
+        "row": "Macro Avg",
+        "metric": "recall",
+        "printed": 0.82,
+        "recomputed": 0.8179,
+        "match": true
+      },
+      {
+        "row": "Macro Avg",
+        "metric": "f1",
+        "printed": 0.82,
+        "recomputed": 0.8223,
+        "match": true
+      },
+      {
+        "row": "Macro Avg",
+        "metric": "support",
+        "printed": 800.0,
+        "recomputed": 800.0,
+        "match": true
+      },
+      {
+        "row": "Weighted Avg",
+        "metric": "precision",
+        "printed": 0.88,
+        "recomputed": 0.8813,
+        "match": true
+      },
+      {
+        "row": "Weighted Avg",
+        "metric": "recall",
+        "printed": 0.81,
+        "recomputed": 0.815,
+        "match": true
+      },
+      {
+        "row": "Weighted Avg",
+        "metric": "f1",
+        "printed": 0.82,
+        "recomputed": 0.8178,
+        "match": true
+      },
+      {
+        "row": "Weighted Avg",
+        "metric": "support",
+        "printed": 800.0,
+        "recomputed": 800.0,
+        "match": true
+      },
+      {
+        "row": "Samples Avg",
+        "metric": "precision",
+        "printed": 0.81,
+        "recomputed": 0.815,
+        "match": true
+      },
+      {
+        "row": "Samples Avg",
+        "metric": "recall",
+        "printed": 0.81,
+        "recomputed": 0.815,
+        "match": true
+      },
+      {
+        "row": "Samples Avg",
+        "metric": "f1",
+        "printed": 0.81,
+        "recomputed": 0.815,
+        "match": true
+      },
+      {
+        "row": "Samples Avg",
+        "metric": "support",
+        "printed": 800.0,
+        "recomputed": 800.0,
+        "match": true
+      }
+    ]
+  },
+  "knn_k10": {
+    "cells_compared": 48,
+    "cells_matching": 48,
+    "sum_tp": 584,
+    "sum_predicted_positive": 676,
+    "n_images": 800,
+    "comparison": [
+      {
+        "row": "Anthracnose",
+        "metric": "precision",
+        "printed": 1.0,
+        "recomputed": 1.0,
+        "match": true
+      },
+      {
+        "row": "Anthracnose",
+        "metric": "recall",
+        "printed": 0.18,
+        "recomputed": 0.1782,
+        "match": true
+      },
+      {
+        "row": "Anthracnose",
+        "metric": "f1",
+        "printed": 0.3,
+        "recomputed": 0.3025,
+        "match": true
+      },
+      {
+        "row": "Anthracnose",
+        "metric": "support",
+        "printed": 101.0,
+        "recomputed": 101.0,
+        "match": true
+      },
+      {
+        "row": "Bacterial Canker",
+        "metric": "precision",
+        "printed": 0.89,
+        "recomputed": 0.8866,
+        "match": true
+      },
+      {
+        "row": "Bacterial Canker",
+        "metric": "recall",
+        "printed": 0.96,
+        "recomputed": 0.9556,
+        "match": true
+      },
+      {
+        "row": "Bacterial Canker",
+        "metric": "f1",
+        "printed": 0.92,
+        "recomputed": 0.9198,
+        "match": true
+      },
+      {
+        "row": "Bacterial Canker",
+        "metric": "support",
+        "printed": 90.0,
+        "recomputed": 90.0,
+        "match": true
+      },
+      {
+        "row": "Cutting Weevil",
+        "metric": "precision",
+        "printed": 1.0,
+        "recomputed": 1.0,
+        "match": true
+      },
+      {
+        "row": "Cutting Weevil",
+        "metric": "recall",
+        "printed": 1.0,
+        "recomputed": 1.0,
+        "match": true
+      },
+      {
+        "row": "Cutting Weevil",
+        "metric": "f1",
+        "printed": 1.0,
+        "recomputed": 1.0,
+        "match": true
+      },
+      {
+        "row": "Cutting Weevil",
+        "metric": "support",
+        "printed": 93.0,
+        "recomputed": 93.0,
+        "match": true
+      },
+      {
+        "row": "Die Back",
+        "metric": "precision",
+        "printed": 0.81,
+        "recomputed": 0.8092,
+        "match": true
+      },
+      {
+        "row": "Die Back",
+        "metric": "recall",
+        "printed": 1.0,
+        "recomputed": 1.0,
+        "match": true
+      },
+      {
+        "row": "Die Back",
+        "metric": "f1",
+        "printed": 0.89,
+        "recomputed": 0.8945,
+        "match": true
+      },
+      {
+        "row": "Die Back",
+        "metric": "support",
+        "printed": 123.0,
+        "recomputed": 123.0,
+        "match": true
+      },
+      {
+        "row": "Gall Midge",
+        "metric": "precision",
+        "printed": 0.91,
+        "recomputed": 0.9107,
+        "match": true
+      },
+      {
+        "row": "Gall Midge",
+        "metric": "recall",
+        "printed": 0.56,
+        "recomputed": 0.5604,
+        "match": true
+      },
+      {
+        "row": "Gall Midge",
+        "metric": "f1",
+        "printed": 0.69,
+        "recomputed": 0.6939,
+        "match": true
+      },
+      {
+        "row": "Gall Midge",
+        "metric": "support",
+        "printed": 91.0,
+        "recomputed": 91.0,
+        "match": true
+      },
+      {
+        "row": "Healthy",
+        "metric": "precision",
+        "printed": 0.73,
+        "recomputed": 0.7313,
+        "match": true
+      },
+      {
+        "row": "Healthy",
+        "metric": "recall",
+        "printed": 0.94,
+        "recomputed": 0.9423,
+        "match": true
+      },
+      {
+        "row": "Healthy",
+        "metric": "f1",
+        "printed": 0.82,
+        "recomputed": 0.8235,
+        "match": true
+      },
+      {
+        "row": "Healthy",
+        "metric": "support",
+        "printed": 104.0,
+        "recomputed": 104.0,
+        "match": true
+      },
+      {
+        "row": "Powdery Mildew",
+        "metric": "precision",
+        "printed": 0.88,
+        "recomputed": 0.8764,
+        "match": true
+      },
+      {
+        "row": "Powdery Mildew",
+        "metric": "recall",
+        "printed": 0.91,
+        "recomputed": 0.907,
+        "match": true
+      },
+      {
+        "row": "Powdery Mildew",
+        "metric": "f1",
+        "printed": 0.89,
+        "recomputed": 0.8914,
+        "match": true
+      },
+      {
+        "row": "Powdery Mildew",
+        "metric": "support",
+        "printed": 86.0,
+        "recomputed": 86.0,
+        "match": true
+      },
+      {
+        "row": "Sooty Mould",
+        "metric": "precision",
+        "printed": 1.0,
+        "recomputed": 1.0,
+        "match": true
+      },
+      {
+        "row": "Sooty Mould",
+        "metric": "recall",
+        "printed": 0.33,
+        "recomputed": 0.3304,
+        "match": true
+      },
+      {
+        "row": "Sooty Mould",
+        "metric": "f1",
+        "printed": 0.5,
+        "recomputed": 0.4966,
+        "match": true
+      },
+      {
+        "row": "Sooty Mould",
+        "metric": "support",
+        "printed": 112.0,
+        "recomputed": 112.0,
+        "match": true
+      },
+      {
+        "row": "Micro Avg",
+        "metric": "precision",
+        "printed": 0.86,
+        "recomputed": 0.8639,
+        "match": true
+      },
+      {
+        "row": "Micro Avg",
+        "metric": "recall",
+        "printed": 0.73,
+        "recomputed": 0.73,
+        "match": true
+      },
+      {
+        "row": "Micro Avg",
+        "metric": "f1",
+        "printed": 0.79,
+        "recomputed": 0.7913,
+        "match": true
+      },
+      {
+        "row": "Micro Avg",
+        "metric": "support",
+        "printed": 800.0,
+        "recomputed": 800.0,
+        "match": true
+      },
+      {
+        "row": "Macro Avg",
+        "metric": "precision",
+        "printed": 0.9,
+        "recomputed": 0.9018,
+        "match": true
+      },
+      {
+        "row": "Macro Avg",
+        "metric": "recall",
+        "printed": 0.73,
+        "recomputed": 0.7342,
+        "match": true
+      },
+      {
+        "row": "Macro Avg",
+        "metric": "f1",
+        "printed": 0.75,
+        "recomputed": 0.7528,
+        "match": true
+      },
+      {
+        "row": "Macro Avg",
+        "metric": "support",
+        "printed": 800.0,
+        "recomputed": 800.0,
+        "match": true
+      },
+      {
+        "row": "Weighted Avg",
+        "metric": "precision",
+        "printed": 0.9,
+        "recomputed": 0.8995,
+        "match": true
+      },
+      {
+        "row": "Weighted Avg",
+        "metric": "recall",
+        "printed": 0.73,
+        "recomputed": 0.73,
+        "match": true
+      },
+      {
+        "row": "Weighted Avg",
+        "metric": "f1",
+        "printed": 0.75,
+        "recomputed": 0.7468,
+        "match": true
+      },
+      {
+        "row": "Weighted Avg",
+        "metric": "support",
+        "printed": 800.0,
+        "recomputed": 800.0,
+        "match": true
+      },
+      {
+        "row": "Samples Avg",
+        "metric": "precision",
+        "printed": 0.73,
+        "recomputed": 0.73,
+        "match": true
+      },
+      {
+        "row": "Samples Avg",
+        "metric": "recall",
+        "printed": 0.73,
+        "recomputed": 0.73,
+        "match": true
+      },
+      {
+        "row": "Samples Avg",
+        "metric": "f1",
+        "printed": 0.73,
+        "recomputed": 0.73,
+        "match": true
+      },
+      {
+        "row": "Samples Avg",
+        "metric": "support",
+        "printed": 800.0,
+        "recomputed": 800.0,
+        "match": true
+      }
+    ]
+  },
+  "fig12_custom_cnn_w": {
+    "correct": 318,
+    "total": 320,
+    "accuracy": 0.99375,
+    "row_sums": [
+      43,
+      37,
+      42,
+      46,
+      36,
+      43,
+      30,
+      43
+    ]
+  },
+  "fig12_vgg19_u": {
+    "correct": 265,
+    "total": 320,
+    "accuracy": 0.828125,
+    "row_sums": [
+      43,
+      37,
+      42,
+      46,
+      36,
+      43,
+      30,
+      43
+    ]
+  },
+  "fig12_vgg16_v": {
+    "correct": 266,
+    "total": 320,
+    "accuracy": 0.83125,
+    "row_sums": [
+      43,
+      37,
+      42,
+      46,
+      36,
+      43,
+      30,
+      43
+    ]
+  },
+  "vgg16_vgg19_identical_rows": 5,
+  "table6_total_support": 320,
+  "attainability": [
+    {
+      "claim": "hybrid 99.87% (p18, p24)",
+      "percent": 99.87,
+      "decimals": 2,
+      "n": 80,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "hybrid 99.87% (p18, p24)",
+      "percent": 99.87,
+      "decimals": 2,
+      "n": 160,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "hybrid 99.87% (p18, p24)",
+      "percent": 99.87,
+      "decimals": 2,
+      "n": 320,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "hybrid 99.87% (p18, p24)",
+      "percent": 99.87,
+      "decimals": 2,
+      "n": 800,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "799",
+      "k_truncated": "799"
+    },
+    {
+      "claim": "Table 8 full model 99.8%",
+      "percent": 99.8,
+      "decimals": 1,
+      "n": 80,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "Table 8 full model 99.8%",
+      "percent": 99.8,
+      "decimals": 1,
+      "n": 160,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "Table 8 full model 99.8%",
+      "percent": 99.8,
+      "decimals": 1,
+      "n": 320,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "Table 8 full model 99.8%",
+      "percent": 99.8,
+      "decimals": 1,
+      "n": 800,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "798",
+      "k_truncated": "799"
+    },
+    {
+      "claim": "Table 8 +Attention 98.6%",
+      "percent": 98.6,
+      "decimals": 1,
+      "n": 80,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "Table 8 +Attention 98.6%",
+      "percent": 98.6,
+      "decimals": 1,
+      "n": 160,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "Table 8 +Attention 98.6%",
+      "percent": 98.6,
+      "decimals": 1,
+      "n": 320,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "Table 8 +Attention 98.6%",
+      "percent": 98.6,
+      "decimals": 1,
+      "n": 800,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "789",
+      "k_truncated": "789"
+    },
+    {
+      "claim": "Table 8 +Color Space 97.2%",
+      "percent": 97.2,
+      "decimals": 1,
+      "n": 80,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "Table 8 +Color Space 97.2%",
+      "percent": 97.2,
+      "decimals": 1,
+      "n": 160,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "Table 8 +Color Space 97.2%",
+      "percent": 97.2,
+      "decimals": 1,
+      "n": 320,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": false,
+      "k_rounded": "311",
+      "k_truncated": ""
+    },
+    {
+      "claim": "Table 8 +Color Space 97.2%",
+      "percent": 97.2,
+      "decimals": 1,
+      "n": 800,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "778",
+      "k_truncated": "778"
+    },
+    {
+      "claim": "Table 8 +Augmentation 95.6%",
+      "percent": 95.6,
+      "decimals": 1,
+      "n": 80,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "Table 8 +Augmentation 95.6%",
+      "percent": 95.6,
+      "decimals": 1,
+      "n": 160,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "153",
+      "k_truncated": "153"
+    },
+    {
+      "claim": "Table 8 +Augmentation 95.6%",
+      "percent": 95.6,
+      "decimals": 1,
+      "n": 320,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "306",
+      "k_truncated": "306"
+    },
+    {
+      "claim": "Table 8 +Augmentation 95.6%",
+      "percent": 95.6,
+      "decimals": 1,
+      "n": 800,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "765",
+      "k_truncated": "765"
+    },
+    {
+      "claim": "Table 8 baseline 93.1%",
+      "percent": 93.1,
+      "decimals": 1,
+      "n": 80,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "Table 8 baseline 93.1%",
+      "percent": 93.1,
+      "decimals": 1,
+      "n": 160,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "149",
+      "k_truncated": "149"
+    },
+    {
+      "claim": "Table 8 baseline 93.1%",
+      "percent": 93.1,
+      "decimals": 1,
+      "n": 320,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "298",
+      "k_truncated": "298"
+    },
+    {
+      "claim": "Table 8 baseline 93.1%",
+      "percent": 93.1,
+      "decimals": 1,
+      "n": 800,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "745",
+      "k_truncated": "745"
+    },
+    {
+      "claim": "EfficientNet-B7 94.7% (p17)",
+      "percent": 94.7,
+      "decimals": 1,
+      "n": 80,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "EfficientNet-B7 94.7% (p17)",
+      "percent": 94.7,
+      "decimals": 1,
+      "n": 160,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "EfficientNet-B7 94.7% (p17)",
+      "percent": 94.7,
+      "decimals": 1,
+      "n": 320,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": false,
+      "k_rounded": "303",
+      "k_truncated": ""
+    },
+    {
+      "claim": "EfficientNet-B7 94.7% (p17)",
+      "percent": 94.7,
+      "decimals": 1,
+      "n": 800,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "758",
+      "k_truncated": "758"
+    },
+    {
+      "claim": "VGG19 93.5% (p17)",
+      "percent": 93.5,
+      "decimals": 1,
+      "n": 80,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "VGG19 93.5% (p17)",
+      "percent": 93.5,
+      "decimals": 1,
+      "n": 160,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "VGG19 93.5% (p17)",
+      "percent": 93.5,
+      "decimals": 1,
+      "n": 320,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "VGG19 93.5% (p17)",
+      "percent": 93.5,
+      "decimals": 1,
+      "n": 800,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "748",
+      "k_truncated": "748"
+    },
+    {
+      "claim": "KNN k=3 81.5% (p15)",
+      "percent": 81.5,
+      "decimals": 1,
+      "n": 80,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "KNN k=3 81.5% (p15)",
+      "percent": 81.5,
+      "decimals": 1,
+      "n": 160,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": false,
+      "k_rounded": "",
+      "k_truncated": ""
+    },
+    {
+      "claim": "KNN k=3 81.5% (p15)",
+      "percent": 81.5,
+      "decimals": 1,
+      "n": 320,
+      "attainable_by_rounding": false,
+      "attainable_by_truncation": true,
+      "k_rounded": "",
+      "k_truncated": "261"
+    },
+    {
+      "claim": "KNN k=3 81.5% (p15)",
+      "percent": 81.5,
+      "decimals": 1,
+      "n": 800,
+      "attainable_by_rounding": true,
+      "attainable_by_truncation": true,
+      "k_rounded": "652",
+      "k_truncated": "652"
+    }
+  ]
+}

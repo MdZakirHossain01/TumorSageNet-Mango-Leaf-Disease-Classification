@@ -1,0 +1,48 @@
+# Shared defaults. Each value is tagged:
+#   [paper]      stated in the article
+#   [assumption] reproduction assumption (article silent or ambiguous)
+protocol: main
+seed: 42                       # [assumption] supplemental seeds 43, 44
+run_status: MEASURED           # MEASURED | EXTERNAL_DATASET | SMOKE_SYNTHETIC
+output_dir: reports/runs
+bootstrap_resamples: 2000
+data:
+  root: data/raw               # authorised original images (not in Git)
+  manifest: data/manifest.csv
+  class_names: []              # empty = from manifest (8 classes expected)
+  image_size: 224              # [paper] 224; 528 for EfficientNet-B7 / hybrid
+  color_space: rgb             # [paper] RGB/HSL/LAB/XYZ/YCbCr compared
+  normalization: auto          # [assumption] ImageNet stats for pretrained RGB, else train-split stats
+  interpolation: area          # [assumption]
+  source_label: authorized_original
+  augment:
+    enabled: true              # [paper] flips, rotation +-25 deg, zoom 20 %, contrast
+    hflip_p: 0.5               # [assumption]
+    vflip_p: 0.5               # [assumption]
+    rotation_deg: 25.0         # [paper]
+    zoom: 0.2                  # [paper]
+    contrast: 0.2              # [assumption] range not stated
+    border_mode: constant      # [assumption]
+split:
+  train: 0.70                  # [paper] p6, p17 (p11 algorithm says 75/25)
+  val: 0.20
+  test: 0.10
+  seed: 42
+  group_keys: [tree_id, leaf_id, session_id, duplicate_group]
+train:
+  epochs: 50                   # [paper] Table 10
+  batch_size: 32               # [paper]
+  lr: 0.001                    # [paper]
+  optimizer: adam              # [paper]
+  weight_decay: 0.0            # [assumption]
+  patience: 10                 # [assumption] early stopping on val loss is [paper]
+  min_delta: 0.0
+  trainable: all               # [assumption] fine-tuning depth not stated
+  grad_accum: 1
+  amp: true                    # CUDA only
+  num_workers: 0
+  device: auto
+model:
+  name: custom_cnn
+  pretrained: true
+  params: {}

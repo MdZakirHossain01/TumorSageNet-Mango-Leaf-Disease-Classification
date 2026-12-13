@@ -1,0 +1,6 @@
+# Main comparison: every primary model on the same split, seed 42.
+# Run with scripts/run_all.py (reads this file).
+protocol: main
+seeds: [42]
+supplemental_seeds: [43, 44]
+models: [custom_cnn, hybrid, knn3, knn10, alexnet, vgg16, vgg19, efficientnet_b7]

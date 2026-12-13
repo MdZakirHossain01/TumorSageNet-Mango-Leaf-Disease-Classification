@@ -1,0 +1,4 @@
+# Ablation chains defined in src/tumorsagenet/evaluation/ablation.py.
+protocol: ablation
+seeds: [42]
+chains: [cnn_chain, hybrid_chain, extensions]

@@ -1,0 +1,6 @@
+provenance,configuration,augmentation,color_space,attention,lstm,accuracy_pct
+PUBLISHED_REFERENCE,Baseline CNN,×,×,×,×,93.1
+PUBLISHED_REFERENCE,+Augmentation,✓,×,×,×,95.6
+PUBLISHED_REFERENCE,+Color Space,✓,✓,×,×,97.2
+PUBLISHED_REFERENCE,+Attention,✓,✓,✓,×,98.6
+PUBLISHED_REFERENCE,+LSTM (Full Model),✓,✓,✓,✓,99.8

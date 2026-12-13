@@ -1,0 +1,14 @@
+# Synthetic CPU smoke defaults. Produces SMOKE_SYNTHETIC runs only.
+base: ../base.yaml
+protocol: smoke
+run_status: SMOKE_SYNTHETIC
+bootstrap_resamples: 200
+data:
+  image_size: 64
+  source_label: synthetic_fixture
+  normalization: channel_stats
+train:
+  epochs: 2
+  batch_size: 16
+  device: cpu
+  amp: false

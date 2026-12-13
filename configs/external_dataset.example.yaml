@@ -1,0 +1,13 @@
+# EXAMPLE ONLY. Runs on a public dataset are EXTERNAL_DATASET and are never
+# compared with the article's numbers. Example: MangoLeafBD (Ahmed et al.,
+# Data in Brief 47:108941, 2023; doi:10.17632/hxsnvwty3r.1; CC BY-NC 3.0).
+# Download it yourself under its licence; this repository does not redistribute it.
+# MangoLeafBD contains zoom/rotation copies of the same leaf: always run
+# `tumorsagenet manifest` with duplicate grouping before splitting.
+base: models/custom_cnn.yaml
+run_status: EXTERNAL_DATASET
+output_dir: reports/runs
+data:
+  root: data/external/MangoLeafBD
+  manifest: data/external/mangoleafbd_manifest.csv
+  source_label: external:MangoLeafBD

@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tumorsagenet"
+version = "0.1.0"
+description = "Reproducible research implementation and audit of the TumorSageNet mango leaf disease study (Scientific Reports 16, 11033, 2026)."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Md Zakir Hossain (repository maintainer)" }]
+dependencies = [
+  "torch>=2.2",
+  "torchvision>=0.17",
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "scikit-learn>=1.3",
+  "pandas>=2.0",
+  "matplotlib>=3.7",
+  "pillow>=10.0",
+  "pyyaml>=6.0",
+  "opencv-python-headless>=4.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "pytest-cov>=4.1", "ruff>=0.4"]
+
+[project.scripts]
+tumorsagenet = "tumorsagenet.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+markers = [
+  "smoke: CPU-friendly fixture tests, never scientific results",
+  "slow: real-size model tests (EfficientNet-B7 at 528 px)",
+  "gpu: requires CUDA",
+]
+filterwarnings = ["ignore::UserWarning:torch.*"]
+
+[tool.coverage.run]
+source = ["tumorsagenet"]
+branch = true

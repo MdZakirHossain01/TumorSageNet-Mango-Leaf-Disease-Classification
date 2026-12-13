@@ -1,0 +1,5 @@
+# Optimiser comparison mentioned on p14 (results not printed in the article).
+protocol: optimizers
+seeds: [42]
+models: [custom_cnn]
+optimizers: [sgd, rmsprop, adam, nadam]

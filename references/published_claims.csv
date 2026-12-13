@@ -1,0 +1,35 @@
+source_page,source_item,model,metric,value,unit,cohort,notes
+1,Abstract,custom_cnn,accuracy,100,percent,null,"also precision, recall and F1 = 100%"
+1,Abstract,hybrid,accuracy,null,null,null,"'comparable results'; no number"
+1,Abstract,dataset,n_images,800,images,all,"Rajshahi, Bangladesh"
+6,Data acquisition,dataset,capture_resolution,6000x4000,pixels,all,"Canon EOS 250D, 18-55 mm lens, JPEG"
+6,Data acquisition,dataset,n_classes,6,classes,all,"Anthracnose, Bacterial Canker, Gall Midge, Die Back, Powdery Mildew, Sooty Mould"
+6,Data acquisition,dataset,model_input,224x224,pixels,all,"resized for model input"
+6,Data acquisition,dataset,split,70/20/10,percent,all,"train/validation/test; repeated p17"
+11,Eq. (1)-(2),dataset,split,75/25,percent,all,"algorithm section: train/validation only"
+12,Hybrid architecture,hybrid,input,528x528x3,pixels,null,
+13,Attention integration,hybrid,backbone_grid,16x16x2560,tensor,null,"'approximately'; Fig. 8 caption"
+14,Hardware,environment,gpu,NVIDIA GeForce RTX 3080,null,null,"i9-12900K, 64 GB RAM, Windows 10, Python 3.8.5, TensorFlow and PyTorch"
+14,Hyperparameters,all,learning_rate,0.001,null,null,"SGD, RMSprop, Adam, Nadam compared; Adam selected"
+15,Narrative,knn3,accuracy,81.5,percent,null,
+15,Narrative,knn10,accuracy,73,percent,null,"printed as 'o0.73%'"
+15,Narrative,alexnet,accuracy,92,percent,null,
+17,Narrative,efficientnet_b7,accuracy,94.7,percent,null,"cites Table 4 (a KNN table)"
+17,Narrative,vgg19,accuracy,93.5,percent,null,
+17,Narrative,vgg16,accuracy,93,percent,null,
+17,Narrative,custom_cnn,accuracy,100,percent,null,"cites Table 5, which prints 0.99"
+17,Narrative,hybrid,accuracy,100,percent,null,"cites Table 6"
+17,Regularization,all,dropout,0.5,null,null,"plus batch normalization and early stopping on validation loss"
+18,Results,hybrid,accuracy,99.87,percent,null,
+18,Results,baselines,accuracy_range,92-97,percent,null,"AlexNet, VGG16, VGG19, KNN and ResNet50"
+18,Comparative evaluation,FrCNnet,accuracy,99.2,percent,literature,"Saleem et al. 2021; not a head-to-head experiment"
+18,Comparative evaluation,WO-RNN,accuracy,96,percent,literature,"Selvakumar et al. 2023"
+18,Comparative evaluation,LeafNet,accuracy,98.7,percent,literature,"Table 7 prints 'High' instead"
+18,Comparative evaluation,FL-CNN,accuracy,99.4,percent,literature,"Mehta et al. 2023"
+18,Table 7,custom_cnn,accuracy,100,percent,null,"precision/recall/F1 1.00/1.00/1.00"
+18,Table 7,hybrid,accuracy,100,percent,null,"precision/recall/F1 1.00/1.00/1.00"
+20,Quantitative analysis,custom_cnn,macro_auc,1.00,null,null,"text cites Fig. 13, which shows training curves"
+20,Quantitative analysis,hybrid,macro_auc,0.998,null,null,"text cites Fig. 13"
+20,Quantitative analysis,hybrid,n_classes,6,classes,null,"'all six disease classes'; Fig. 12 shows eight"
+24,Conclusion,hybrid,accuracy,99.87,percent,null,
+24,Data availability,dataset,access,on request,null,null,"from the corresponding author (Shashi Kant)"

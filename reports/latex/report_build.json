@@ -1,0 +1,7 @@
+{
+  "tex": "reports\\latex\\report.tex",
+  "tables": "reports\\latex\\tables",
+  "runs": 0,
+  "compiled": false,
+  "reason": "no latexmk/pdflatex on PATH"
+}

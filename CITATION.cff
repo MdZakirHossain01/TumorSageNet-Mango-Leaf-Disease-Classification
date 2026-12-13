@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite the original article (preferred-citation)
+  and, where relevant, this repository.
+title: "TumorSageNet: Mango Leaf Disease Classification (reproduction repository)"
+type: software
+version: 0.1.0
+date-released: "2026-12-13"
+repository-code: "https://github.com/MdZakirHossain01/TumorSageNet-Mango-Leaf-Disease-Classification"
+authors:
+  - family-names: Hossain
+    given-names: Md Zakir
+    affiliation: "Grand Canyon University, Phoenix, USA (publication affiliation)"
+keywords:
+  - mango leaf disease
+  - plant pathology
+  - EfficientNet-B7
+  - shifted window attention
+  - LSTM
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "TumorSageNet CNN hybrid architecture enables accurate detection of mango leaf pathologies"
+  authors:
+    - family-names: Ghosh
+      given-names: Hritwik
+    - family-names: Rahat
+      given-names: Irfan Sadiq
+    - family-names: Hossain
+      given-names: Md Zakir
+    - family-names: Emon
+      given-names: Md. Mintajur Rahman
+    - family-names: Kant
+      given-names: Shashi
+    - family-names: Maniruzzaman
+      given-names: Md.
+  journal: "Scientific Reports"
+  volume: 16
+  start: 11033
+  year: 2026
+  doi: "10.1038/s41598-026-40944-2"
+  license: CC-BY-NC-ND-4.0

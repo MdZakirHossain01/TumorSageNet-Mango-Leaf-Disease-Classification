@@ -1,0 +1,20 @@
+base: ../base.yaml
+data:
+  image_size: 528              # [paper] p12
+train:
+  batch_size: 32               # [paper]
+model:
+  name: hybrid
+  pretrained: true             # ImageNet EfficientNet-B7 backbone
+  params:
+    grid: 16                   # [paper] Fig. 8 says 16x16; torchvision gives 17x17 -> aligned
+    align: adaptive_avg        # [assumption]
+    embed_dim: 256             # [assumption] patch-merging output width not stated
+    heads: 8                   # [assumption]
+    window: 4                  # [paper] 4x4 windows
+    shift: 2                   # [paper] shift by half a window
+    lstm_hidden: 128           # [assumption]
+    lstm_layers: 1             # [assumption]
+    readout: last              # [assumption]
+    dropout: 0.5               # [paper] p17
+    mode: full
